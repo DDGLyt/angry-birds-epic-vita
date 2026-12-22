@@ -1,0 +1,13 @@
+build/
+*.vpk
+*.apk
+*.so
+*.self
+*.velf
+*.log
+__pycache__/
+sce_sys/icon0.png
+sce_sys/livearea/contents/*.png
+ecras/
+src/mets.inc
+save/
